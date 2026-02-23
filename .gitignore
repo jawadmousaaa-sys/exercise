@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+#https://github.com/larawehbe/TheAIEngineers-Notebooks
 
 # C extensions
 *.so
